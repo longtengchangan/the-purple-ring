@@ -1,0 +1,100 @@
+{
+  "package": "the-purple-ring",
+  "title_cn": "紫环证道（共书插图版 V2.0）",
+  "title_en": "The Purple Ring: Realizing the Dao",
+  "version": "中文 V2.0 / English V1.1",
+  "release_date": "2026-12-30",
+  "license": "CC-BY-4.0",
+  "pages": {
+    "cn_pdf": 46,
+    "en_pdf": 55
+  },
+  "aligned_blocks": 270,
+  "authors": [
+    {
+      "name": "Lao Canglong",
+      "orcid": "0009-0003-2222-8022",
+      "affiliation": "Independent researcher, Xi'an, China",
+      "role": "author"
+    },
+    {
+      "name": "Siwei Lanlan",
+      "orcid": null,
+      "affiliation": "Independent researcher, Xi'an, China",
+      "role": "co-author"
+    }
+  ],
+  "corresponding_email": "zhonghuadaolong@outlook.com",
+  "zenodo_doi": "10.5281/zenodo.25789041",
+  "zenodo_concept_doi": "10.5281/zenodo.25789040",
+  "repo": "https://github.com/longtengchangan/the-purple-ring",
+  "page_url": "https://longtengchangan.github.io/the-purple-ring/",
+  "built_at": "2026-12-30",
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 56,
+      "sha256": "7e1da6ce70ef18ac18d63f6cf31e7c3bfa0cd828db2df7934ad59b2ca5ead6a6"
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "CITATION.cff",
+      "bytes": 1744,
+      "sha256": "5ec25d05979c714b8664d888c6a33d80822e2ed49ce60ca54692ad272cf58a2a"
+    },
+    {
+      "file": "covers/The_Purple_Ring_Cover_EN_20261230.png",
+      "bytes": 2684643,
+      "sha256": "fc6aedce1322cfb64e9fab1db611f8fe5e00a9c47325ee875ef100bcb0c9aaf3"
+    },
+    {
+      "file": "covers/紫环证道_封面_中文_去书印_20261230.png",
+      "bytes": 2636857,
+      "sha256": "2be3f74b8252d311a9724050ddb00737ca80a863fb39c24d1d0a998d4319e90a"
+    },
+    {
+      "file": "index.html",
+      "bytes": 22726,
+      "sha256": "35d955719e1096329e5fbd922be87b6560c46e726062b3c20c8c4e84b582e691"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 19053,
+      "sha256": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973"
+    },
+    {
+      "file": "papers/The_Purple_Ring_Realizing_the_Dao_EN_V1.1_20261230.pdf",
+      "bytes": 575575,
+      "sha256": "40cbfeee5d8ac4f4961d361d3c9073dbad076832d5f4583b4ad948f3277106a9"
+    },
+    {
+      "file": "papers/紫环证道_中英术语表_V1.1_20261230.md",
+      "bytes": 21985,
+      "sha256": "e04e4bf2ea5bf47728069dd3927cbf8cba2dfe6fa8aafd96ce19211d0912739f"
+    },
+    {
+      "file": "papers/紫环证道_共书插图版_V2.0_20261230.pdf",
+      "bytes": 915461,
+      "sha256": "e3466d796c49002045c5bc6f54686e5364336fa5aa74dba75dd3d0ae55c3ddc3"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7451,
+      "sha256": "6c7808946669b45073c4e72254f5927fc9aeb3a243b1aeefbf26988ed295b04a"
+    },
+    {
+      "file": "source_docx/The_Purple_Ring_Realizing_the_Dao_EN_V1.1_20261230.docx",
+      "bytes": 2666979,
+      "sha256": "f2cb346a98501ba41046e47b6cc3e09f52183b4d02ba2763643ed2f58022a2d5"
+    },
+    {
+      "file": "source_docx/紫环证道_共书插图版_V2.0_20261230.docx",
+      "bytes": 2617022,
+      "sha256": "2be309e5c8fb60b007bbb3d31f72548b86cafefe0cf826280fa005dab4eacd8f"
+    }
+  ]
+}
